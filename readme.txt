@@ -25,6 +25,7 @@ HOW TO RUN:
 3. Run: node server.js
 4. Open browser and go to http://localhost:3000
 5. (For Task 6) Ensure MongoDB service is running
+Internship project uploaded to GitHub.
 
 NOTES:
 - Node modules are excluded from submission as per standard practice.
