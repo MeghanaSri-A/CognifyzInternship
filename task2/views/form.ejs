@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Form</title>
+</head>
+
+<body style="
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e3f2fd;
+    font-family: Arial;
+">
+
+    <div style="
+        background: white;
+        padding: 30px;
+        width: 320px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    ">
+        <h2 style="text-align: center;">User Registration</h2>
+
+        <form action="/submit" method="POST">
+            <label>Name:</label><br>
+            <input type="text" name="username" style="width: 100%;"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email" style="width: 100%;"><br><br>
+
+            <label>Age:</label><br>
+            <input type="number" name="age" style="width: 100%;"><br><br>
+
+            <button type="submit" style="
+                width: 100%;
+                padding: 8px;
+                background-color: #1976d2;
+                color: white;
+                border: none;
+                border-radius: 5px;
+            ">
+                Submit
+            </button>
+        </form>
+    </div>
+
+</body>
+</html>
